@@ -179,3 +179,115 @@ footer {
   align-items: center;
   border-top: 1px solid var(--cor-destaque1);
 }
+
+main > h1 {
+  margin: 20px 16px 8px;
+}
+
+.contato-introducao {
+  text-align: center;
+}
+
+.contato-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.contato-layout > section {
+  margin: 16px 0;
+  background-color: var(--cor-fundo-historia);
+}
+
+.informacoes-contato address {
+  font-style: normal;
+}
+
+.informacoes-contato a {
+  color: var(--cor-primaria);
+}
+
+.aviso-ficticio {
+  font-size: 0.9rem;
+}
+
+.informacoes-contato iframe {
+  display: block;
+  width: 100%;
+  height: 220px;
+  border: 1px solid var(--cor-destaque1);
+}
+
+.campo-formulario {
+  margin-bottom: 12px;
+}
+
+.campo-formulario label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.campo-formulario input,
+.campo-formulario textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--cor-destaque1);
+  font: inherit;
+}
+
+.campo-formulario textarea {
+  resize: vertical;
+}
+
+.assuntos-formulario {
+  margin: 0 0 12px;
+  padding: 8px;
+  border: 1px solid var(--cor-destaque1);
+}
+
+.assuntos-formulario label {
+  display: block;
+  margin: 8px 0;
+}
+
+.newsletter-formulario {
+  margin-bottom: 12px;
+}
+
+.contato-formulario button {
+  padding: 10px 16px;
+  border: 0;
+  background-color: var(--cor-primaria);
+  color: var(--cor-branco);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contato-formulario button:hover {
+  background-color: var(--cor-destaque1);
+}
+
+.equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.equipe-grid figure {
+  min-width: 0;
+  text-align: center;
+}
+
+.equipe-grid img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid var(--cor-destaque1);
+}
+
+.equipe-grid figcaption {
+  margin-top: 8px;
+}

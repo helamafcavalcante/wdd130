@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fale Conosco | Águas Bravas Rafting</title>
+  <meta name="description" content="Entre em contato com a Águas Bravas Rafting para tirar dúvidas, consultar reservas ou enviar sugestões.">
+  <meta name="author" content="Helamã Fernandes">
+  <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+  <header>
+    <img src="imagens/logo.png" alt="Logo da Águas Bravas Rafting">
+    <nav>
+      <ul>
+        <li><a href="index.html">Página Inicial</a></li>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="passeios.html">Passeios</a></li>
+        <li><a href="contato.html">Fale Conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Fale Conosco</h1>
+    <p class="contato-introducao">Tem dúvidas sobre nossos passeios? Envie sua mensagem ou fale com a nossa equipe.</p>
+
+    <div class="contato-layout">
+      <section class="informacoes-contato">
+        <h2>Informações da empresa</h2>
+        <p class="aviso-ficticio">Dados, nomes e imagens desta página são fictícios e ilustrativos para fins acadêmicos.</p>
+        <address>
+          <p><strong>Endereço:</strong> Av. das Corredeiras, 100, Foz do Iguaçu - PR</p>
+          <p><strong>Telefone:</strong> (00) 0000-0000</p>
+          <p><strong>E-mail:</strong> <a href="mailto:contato@aguasbravas.example">contato@aguasbravas.example</a></p>
+        </address>
+        <h3>Onde estamos</h3>
+        <p>Mapa ilustrativo da região; não indica o endereço fictício.</p>
+        <iframe
+          title="Mapa ilustrativo da região de Foz do Iguaçu"
+          src="https://maps.google.com/maps?q=Foz%20do%20Igua%C3%A7u%2C%20PR&output=embed"
+          loading="lazy"
+          allowfullscreen>
+        </iframe>
+      </section>
+
+      <section class="contato-formulario">
+        <h2>Envie uma mensagem</h2>
+        <form action="#" method="get">
+          <div class="campo-formulario">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+          </div>
+          <div class="campo-formulario">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <fieldset class="assuntos-formulario">
+            <legend>Finalidade da mensagem:</legend>
+            <label><input type="radio" name="finalidade" value="consulta-geral" required> Consulta Geral</label>
+            <label><input type="radio" name="finalidade" value="pergunta-reserva"> Pergunta sobre Reserva</label>
+            <label><input type="radio" name="finalidade" value="sugestao-site"> Sugestão de Site</label>
+          </fieldset>
+          <div class="campo-formulario">
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+          </div>
+          <div class="newsletter-formulario">
+            <label for="newsletter">
+              <input type="checkbox" id="newsletter" name="newsletter">
+              Quero receber a newsletter mensal
+            </label>
+          </div>
+          <button type="submit">Enviar mensagem</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="equipe-contato">
+      <h2>Nossa equipe</h2>
+      <div class="equipe-grid">
+        <figure>
+          <img src="imagens/rafting-nilo.jpg" alt="Imagem ilustrativa de uma equipe em atividade de rafting" loading="lazy">
+          <figcaption><strong>Bruna Alves</strong><br>Guia de rafting</figcaption>
+        </figure>
+        <figure>
+          <img src="imagens/rafting-yoshino.jpg" alt="Imagem ilustrativa de um bote em atividade de rafting" loading="lazy">
+          <figcaption><strong>Rafael Costa</strong><br>Instrutor de rafting</figcaption>
+        </figure>
+        <figure>
+          <img src="imagens/rafting-cetina.jpg" alt="Imagem ilustrativa de uma equipe navegando em corredeiras" loading="lazy">
+          <figcaption><strong>Camila Rocha</strong><br>Coordenadora de segurança</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Aguas Bravas Rafting | Helamã Fernandes Cavalcante</p>
+    <nav class="redes-sociais" aria-label="Redes sociais">
+      <a href="https://facebook.com" target="_blank" rel="noopener">
+        <img src="imagens/facebook.svg" alt="Facebook">
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener">
+        <img src="imagens/linkedin.svg" alt="LinkedIn">
+      </a>
+      <a href="https://instagram.com" target="_blank" rel="noopener">
+        <img src="imagens/instagram.svg" alt="Instagram">
+      </a>
+    </nav>
+  </footer>
+</body>
+
+</html>
