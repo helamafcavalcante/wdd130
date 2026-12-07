@@ -59,9 +59,18 @@
           </div>
           <fieldset class="assuntos-formulario">
             <legend>Finalidade da mensagem:</legend>
-            <label><input type="radio" name="finalidade" value="consulta-geral" required> Consulta Geral</label>
-            <label><input type="radio" name="finalidade" value="pergunta-reserva"> Pergunta sobre Reserva</label>
-            <label><input type="radio" name="finalidade" value="sugestao-site"> Sugestão de Site</label>
+            <div>
+              <input type="radio" id="consulta-geral" name="finalidade" value="consulta-geral" required>
+              <label for="consulta-geral">Consulta Geral</label>
+            </div>
+            <div>
+              <input type="radio" id="pergunta-reserva" name="finalidade" value="pergunta-reserva">
+              <label for="pergunta-reserva">Pergunta sobre Reserva</label>
+            </div>
+            <div>
+              <input type="radio" id="sugestao-site" name="finalidade" value="sugestao-site">
+              <label for="sugestao-site">Sugestão de Site</label>
+            </div>
           </fieldset>
           <div class="campo-formulario">
             <label for="mensagem">Mensagem:</label>
@@ -73,7 +82,7 @@
               Quero receber a newsletter mensal
             </label>
           </div>
-          <button type="submit">Enviar mensagem</button>
+          <button type="submit" id="enviar-mensagem" name="acao" value="enviar">Enviar mensagem</button>
         </form>
       </section>
     </div>
@@ -98,7 +107,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 Aguas Bravas Rafting | Helamã Fernandes Cavalcante</p>
+    <p>&copy; 2026 Águas Bravas Rafting | Helamã Fernandes Cavalcante</p>
     <nav class="redes-sociais" aria-label="Redes sociais">
       <a href="https://facebook.com" target="_blank" rel="noopener">
         <img src="imagens/facebook.svg" alt="Facebook">
